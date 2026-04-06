@@ -1,0 +1,102 @@
+.table {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e5eb;
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+.header {
+  display: flex;
+  background: #f0f3f7;
+  flex-shrink: 0;
+  padding-right: 8px;
+}
+
+.header > div {
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+
+.headerCellNumber {
+  width: 48px;
+  min-width: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.headerCellType {
+  width: 120px;
+  min-width: 120px;
+}
+
+.headerCellDate {
+  width: 160px;
+  min-width: 160px;
+}
+
+.headerCellAuto {
+  width: 140px;
+  min-width: 140px;
+  white-space: nowrap;
+}
+
+.headerCellReading {
+  width: 160px;
+  min-width: 160px;
+  white-space: nowrap;
+}
+
+.headerCellAddress,
+.headerCellNote {
+  flex: 1;
+  min-width: 0;
+}
+
+.headerCellAction {
+  width: 64px;
+  min-width: 64px;
+}
+
+.headerText {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.23;
+  color: #697180;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  min-height: 0;
+}
+
+.body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.body::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: #ced5de;
+  border-radius: 4px;
+}
+
+.body::-webkit-scrollbar-thumb:hover {
+  background: #a0a8b4;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  font-size: 14px;
+  color: #697180;
+}

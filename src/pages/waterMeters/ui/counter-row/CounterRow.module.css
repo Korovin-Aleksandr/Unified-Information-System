@@ -1,0 +1,133 @@
+.row {
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e5eb;
+  transition: background-color 0.15s;
+}
+
+.row:hover {
+  background: #f7f8f9;
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 12px;
+}
+
+.cellNumber {
+  composes: cell;
+  align-items: center;
+  width: 48px;
+  min-width: 48px;
+}
+
+.cellType {
+  composes: cell;
+  width: 120px;
+  min-width: 120px;
+}
+
+.cellDate {
+  composes: cell;
+  width: 160px;
+  min-width: 160px;
+}
+
+.cellAuto {
+  composes: cell;
+  width: 140px;
+  min-width: 140px;
+}
+
+.cellReading {
+  composes: cell;
+  width: 160px;
+  min-width: 160px;
+}
+
+.cellAddress {
+  composes: cell;
+  flex: 1;
+  min-width: 0;
+}
+
+.cellNote {
+  composes: cell;
+  flex: 1;
+  min-width: 0;
+}
+
+.cellAction {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 12px;
+  width: 64px;
+  min-width: 64px;
+  height: 40px;
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.43;
+}
+
+.numberText {
+  composes: text;
+  color: #5e6674;
+}
+
+.bodyText {
+  composes: text;
+  color: #1f2939;
+}
+
+.noteText {
+  composes: text;
+  color: #5e6674;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 10px 12px;
+  border: none;
+  background: #fee3e3;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0;
+  transition:
+    opacity 0.15s,
+    background-color 0.15s;
+}
+
+.row:hover .deleteButton {
+  opacity: 1;
+}
+
+.deleteButton:hover {
+  background: #fed7d7;
+}
+
+.spinner {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #e0e5eb;
+  border-top-color: #c53030;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
